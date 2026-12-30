@@ -1,0 +1,131 @@
+[
+  {
+    "Title": "2.6.1 — новый профиль 2k27 V1",
+    "Tag": "New profile",
+    "Description": "Добавлен C#-профиль 2k27 V1: базовые TEMPO, GREEN и QS GREEN, отдельные тайминги, STAND MS 582 и STAMINA MAX по умолчанию. Во вкладке Джампшоты — отдельная картинка Tall Guard Jumper для роста 6′5″ и выше. Перенос частичный: аппаратное меню, настройка по пробным броскам, loadouts и комбинации дриблинга не реализованы. Работа в игре требует проверки.",
+    "Translations": { "en": { "Title": "2.6.1 — 2k27 V1 profile", "Tag": "New profile", "Description": "Added a partial C# adaptation with core TEMPO, GREEN and QS GREEN systems, separate timings, STAND MS 582 and STAMINA MAX defaults. A dedicated 6′5″+ Tall Guard Jumper image is available in Jumpshots. Source device menus, tuning, loadouts and dribble combos are not implemented. In-game validation is required." } }
+  },
+  {
+    "Title": "2.6 — 2k26 V2 и кнопки контроллера",
+    "Tag": "Update",
+    "Description": "Добавлен 2k26 V2 с отдельными настройками и PUSH-пресетом: Auto Green 576 мс, Tempo 44 мс. Профили переименованы в 2k26 V1, 2k26 V2 и Roblox / Practical Basketball V1. Панели PHYSICAL и VIRTUAL показывают кнопки и силу нажатия триггеров; виртуальные подписи всегда Xbox. PIN и HorusX удалены. Работа V2 в игре требует проверки; аппаратный Overclock Cronus недоступен.",
+    "Translations": {
+      "en": { "Title": "2.6 — 2k26 V2 and controller buttons", "Tag": "Update", "Description": "Added 2k26 V2 with separate settings and a PUSH preset: Auto Green 576 ms, Tempo 44 ms. Profiles are now 2k26 V1, 2k26 V2 and Roblox / Practical Basketball V1. Live buttons and trigger pressure follow the physical controller; virtual labels always use Xbox. Removed the author PIN and HorusX. V2 requires in-game testing; Cronus hardware overclock is unavailable." }
+    }
+  },
+  {
+    "Title": "2.5.1 — Practical Basketball",
+    "Tag": "Update",
+    "Description": "Panda заменён экспериментальным профилем TUX’s для Roblox / Practical Basketball с 13 настройками. PIN автора сохранён. ZenAbuser подписан NBA 2K26; его джампшоты не показываются для Practical. Работа нового профиля в игре требует проверки.",
+    "Translations": {
+      "ru": { "Title": "2.5.1 — Practical Basketball", "Tag": "Обновление", "Description": "Panda заменён экспериментальным профилем TUX’s для Roblox / Practical Basketball с 13 настройками. PIN автора сохранён. ZenAbuser подписан NBA 2K26; его джампшоты не показываются для Practical. Работа нового профиля в игре требует проверки." },
+      "en": { "Title": "2.5.1 — Practical Basketball", "Tag": "Update", "Description": "Panda has been replaced by an experimental TUX’s profile for Roblox / Practical Basketball with 13 settings. The author PIN gate is retained. ZenAbuser is labelled NBA 2K26, and its jumpshots are not shown for Practical. In-game validation is still required." },
+      "pl": { "Title": "2.5.1 — Practical Basketball", "Tag": "Aktualizacja", "Description": "Panda został zastąpiony eksperymentalnym profilem TUX’s dla Roblox / Practical Basketball z 13 ustawieniami. Zachowano blokadę PIN autora. ZenAbuser oznaczono jako NBA 2K26; jego rzuty nie są wyświetlane dla Practical. Wymagana jest weryfikacja w grze." },
+      "cs": { "Title": "2.5.1 — Practical Basketball", "Tag": "Aktualizace", "Description": "Panda byl nahrazen experimentálním profilem TUX’s pro Roblox / Practical Basketball s 13 nastaveními. PIN autora zůstal zachován. ZenAbuser je označen NBA 2K26; jeho střely se pro Practical nezobrazují. Je třeba ověřit chování ve hře." }
+    }
+  },
+  {
+    "Title": "2.5 — Panda Auto Green V2.2",
+    "Tag": "New Script",
+    "Description": "Добавлен экспериментальный C#-профиль Panda Auto Green V2.2 с отдельными 12 параметрами. Джампшоты показываются для выбранного профиля: картинки есть у ZenAbuser, для Panda пока не добавлены. Соответствие оригиналу и работа в игре требуют проверки.",
+    "Translations": {
+      "ru": { "Title": "2.5 — Panda Auto Green V2.2", "Tag": "Новый скрипт", "Description": "Добавлен экспериментальный C#-профиль Panda Auto Green V2.2 с отдельными 12 параметрами. Джампшоты показываются для выбранного профиля: картинки есть у ZenAbuser, для Panda пока не добавлены. Соответствие оригиналу и работа в игре требуют проверки." },
+      "en": { "Title": "2.5 — Panda Auto Green V2.2", "Tag": "New Script", "Description": "Added an experimental Panda Auto Green V2.2 C# profile with 12 separate parameters. Jumpshots follow the selected profile: ZenAbuser has images; Panda has none yet. Source parity and in-game behavior still require validation." },
+      "pl": { "Title": "2.5 — Panda Auto Green V2.2", "Tag": "Nowy skrypt", "Description": "Dodano eksperymentalny profil C# Panda Auto Green V2.2 z 12 osobnymi parametrami. Rzuty zależą od wybranego profilu: ZenAbuser ma obrazy, Panda jeszcze ich nie ma. Zgodność z oryginałem i działanie w grze wymagają weryfikacji." },
+      "cs": { "Title": "2.5 — Panda Auto Green V2.2", "Tag": "Nový skript", "Description": "Přidán experimentální profil C# Panda Auto Green V2.2 s 12 samostatnými parametry. Obrázky střelby odpovídají vybranému profilu: ZenAbuser je má, Panda zatím ne. Shodu s originálem a chování ve hře je třeba ověřit." }
+    }
+  },
+  {
+    "Title": "2.4.6 — Плеер и загрузка обновлений",
+    "Tag": "Update",
+    "Description": "Музыкальный плеер снова виден в верхней панели, Discord расположен отдельно. Убраны подложки вокруг картинок джампшотов. На экране загрузки появилась крупная плашка с процентами и снежной шапкой.",
+    "Translations": {
+      "ru": { "Title": "2.4.6 — Плеер и загрузка обновлений", "Tag": "Обновление", "Description": "Музыкальный плеер снова виден в верхней панели, Discord расположен отдельно. Убраны подложки вокруг картинок джампшотов. На экране загрузки появилась крупная плашка с процентами и снежной шапкой." },
+      "en": { "Title": "2.4.6 — Music player and download progress", "Tag": "Update", "Description": "The music player is visible in the header again, with a separate Discord control. Extra backgrounds around jumpshot images have been removed. The download screen now has a large percentage badge with a snow cap." },
+      "pl": { "Title": "2.4.6 — Odtwarzacz i postęp pobierania", "Tag": "Aktualizacja", "Description": "Odtwarzacz jest ponownie widoczny w nagłówku, a Discord ma osobny przycisk. Usunięto dodatkowe tła wokół obrazów rzutów. Ekran pobierania ma duży wskaźnik procentowy ze śnieżną czapą." },
+      "cs": { "Title": "2.4.6 — Přehrávač a průběh stahování", "Tag": "Aktualizace", "Description": "Přehrávač je opět viditelný v záhlaví a Discord má samostatné ovládání. Byla odstraněna dodatečná pozadí obrázků střelby. Obrazovka stahování nyní obsahuje velký procentuální ukazatel se sněhovou čepicí." }
+    }
+  },
+  {
+    "Title": "2.4.5 — Джампшоты и инструкция",
+    "Tag": "Update",
+    "Description": "Добавлены две картинки джампшотов для ZenAbuser V2 и короткая инструкция с официальными ссылками. Контроллер перенесён на Home, музыка и Discord собраны в отдельном блоке, параметры сгруппированы.",
+    "Translations": {
+      "ru": { "Title": "2.4.5 — Джампшоты и инструкция", "Tag": "Обновление", "Description": "Добавлены две картинки джампшотов для ZenAbuser V2 и короткая инструкция с официальными ссылками. Контроллер перенесён на Home, музыка и Discord собраны в отдельном блоке, параметры сгруппированы." },
+      "en": { "Title": "2.4.5 — Jumpshots and setup guide", "Tag": "Update", "Description": "Added two jumpshot images for ZenAbuser V2 and a short setup guide with official links. Controller selection is on Home, music and Discord share a compact panel, and script parameters are grouped." },
+      "pl": { "Title": "2.4.5 — Rzuty i instrukcja", "Tag": "Aktualizacja", "Description": "Dodano dwa obrazy rzutów dla ZenAbuser V2 i krótką instrukcję z oficjalnymi linkami. Wybór kontrolera przeniesiono do Home, muzykę i Discord zebrano w jednym panelu, a parametry pogrupowano." },
+      "cs": { "Title": "2.4.5 — Střelba a návod", "Tag": "Aktualizace", "Description": "Přidány dva obrázky střelby pro ZenAbuser V2 a stručný návod s oficiálními odkazy. Výběr ovladače je na Home, hudba a Discord mají společný panel a parametry jsou seskupeny." }
+    }
+  },
+  {
+    "Title": "2.4.4 — Загрузка обновлений внутри программы",
+    "Tag": "Update",
+    "Description": "Проверка версии переведена с GitHub API на публичный version.json. Добавлена зимняя карточка загрузки с процентами, объёмом файла и этапом проверки SHA-256.",
+    "Translations": {
+      "ru": { "Title": "2.4.4 — Загрузка обновлений внутри программы", "Tag": "Обновление", "Description": "Проверка версии переведена с GitHub API на публичный version.json. Добавлена зимняя карточка загрузки с процентами, объёмом файла и этапом проверки SHA-256." },
+      "en": { "Title": "2.4.4 — In-app download progress", "Tag": "Update", "Description": "Version checks now use a public version.json instead of the GitHub API. A winter-themed download card shows percentage, downloaded size and the SHA-256 verification stage." },
+      "pl": { "Title": "2.4.4 — Postęp pobierania w aplikacji", "Tag": "Aktualizacja", "Description": "Sprawdzanie wersji korzysta teraz z publicznego version.json zamiast GitHub API. Zimowa karta pokazuje procent pobrania, rozmiar pliku i etap weryfikacji SHA-256." },
+      "cs": { "Title": "2.4.4 — Průběh stahování v aplikaci", "Tag": "Aktualizace", "Description": "Kontrola verze nyní používá veřejný version.json místo GitHub API. Zimní karta zobrazuje procenta, staženou velikost a fázi ověřování SHA-256." }
+    }
+  },
+  {
+    "Title": "2.4.3 — Discord и обновления",
+    "Tag": "Update",
+    "Description": "Добавлены Discord Rich Presence и переключатель ON/OFF. При обнаружении новой стабильной версии обновление обязательно; если проверка недоступна, можно продолжать работу. После перезапуска резервный EXE и загруженный файл удаляются, если новый процесс работает спустя 5 секунд.",
+    "Translations": {
+      "ru": {
+        "Title": "2.4.3 — Discord и обновления",
+        "Tag": "Обновление",
+        "Description": "Добавлены Discord Rich Presence и переключатель ON/OFF. При обнаружении новой стабильной версии обновление обязательно; если проверка недоступна, можно продолжать работу. После перезапуска резервный EXE и загруженный файл удаляются, если новый процесс работает спустя 5 секунд."
+      },
+      "en": {
+        "Title": "2.4.3 — Discord and updates",
+        "Tag": "Update",
+        "Description": "Added Discord Rich Presence and an ON/OFF switch. Updating is required when a newer stable version is detected; if the check is unavailable, you can keep using the app. After restarting, the backup EXE and downloaded file are deleted if the new process is still running after 5 seconds."
+      },
+      "pl": {
+        "Title": "2.4.3 — Discord i aktualizacje",
+        "Tag": "Aktualizacja",
+        "Description": "Dodano Discord Rich Presence i przełącznik ON/OFF. Aktualizacja jest wymagana po wykryciu nowszej stabilnej wersji; jeśli sprawdzenie jest niedostępne, można kontynuować pracę. Po ponownym uruchomieniu kopia zapasowa EXE i pobrany plik są usuwane, jeśli nowy proces nadal działa po 5 sekundach."
+      },
+      "cs": {
+        "Title": "2.4.3 — Discord a aktualizace",
+        "Tag": "Aktualizace",
+        "Description": "Přidána podpora Discord Rich Presence a přepínač ON/OFF. Při zjištění novější stabilní verze je aktualizace povinná; pokud kontrola není dostupná, můžete pokračovat v práci. Po restartu se záložní EXE a stažený soubor odstraní, pokud nový proces po 5 sekundách stále běží."
+      }
+    }
+  },
+  {
+    "Title": "PPZ • Winter Edition",
+    "Tag": "Update",
+    "Description": "Зимнее обновление интерфейса: стеклянные карточки, мягкий синий градиент и привычные настройки контроллера. Добавьте bg.jpg для собственного фона.",
+    "Translations": {
+      "en": { "Title": "PPZ • Winter Edition", "Tag": "Update", "Description": "A winter interface update: glass cards, soft blue gradients and familiar controller settings. Add bg.jpg to the project root before building to use your own background." },
+      "pl": { "Title": "PPZ • Edycja zimowa", "Tag": "Aktualizacja", "Description": "Zimowy interfejs: szklane karty, łagodne niebieskie gradienty i znajome ustawienia kontrolera. Dodaj bg.jpg do katalogu głównego projektu przed kompilacją, aby użyć własnego tła." },
+      "cs": { "Title": "PPZ • Zimní edice", "Tag": "Aktualizace", "Description": "Zimní rozhraní: skleněné karty, jemné modré přechody a známá nastavení ovladače. Pro vlastní pozadí přidejte bg.jpg do kořenové složky projektu před sestavením." },
+      "ru": { "Title": "PPZ • Зимняя версия", "Tag": "Обновление", "Description": "Зимнее обновление интерфейса: стеклянные карточки, мягкий синий градиент и привычные настройки контроллера. Для собственного фона добавьте bg.jpg в корень проекта перед сборкой." }
+    }
+  },
+  {
+    "Title": "Ваш доступ — на вашем ПК",
+    "Tag": "Update",
+    "Description": "Существующая офлайн-проверка лицензии сохранена без изменений. Индикатор в шапке показывает статус лицензии и срок действия.",
+    "Translations": {
+      "en": { "Title": "Your access — on your PC", "Tag": "Update", "Description": "The existing offline licence verification is unchanged. The header indicator shows your licence status and expiry date." },
+      "pl": { "Title": "Twój dostęp — na Twoim komputerze", "Tag": "Aktualizacja", "Description": "Dotychczasowa weryfikacja licencji offline pozostaje bez zmian. Wskaźnik w nagłówku pokazuje status licencji i datę jej wygaśnięcia." },
+      "cs": { "Title": "Váš přístup — na vašem počítači", "Tag": "Aktualizace", "Description": "Stávající offline ověřování licence zůstává beze změn. Ukazatel v záhlaví zobrazuje stav licence a datum vypršení." },
+      "ru": { "Title": "Ваш доступ — на вашем ПК", "Tag": "Обновление", "Description": "Существующая офлайн-проверка лицензии сохранена без изменений. Индикатор в шапке показывает статус лицензии и срок действия." }
+    }
+  },
+  {
+    "Title": "Два трека. Одно настроение.",
+    "Tag": "Update",
+    "Description": "Dean Martin — Let It Snow! по умолчанию и Kodak Black — Already. Переключайте треки в верхнем мини-плеере; настройка громкости остаётся под рукой.",
+    "Translations": {
+      "en": { "Title": "Two tracks. One mood.", "Tag": "Update", "Description": "Dean Martin — Let It Snow! plays first, followed by Kodak Black — Already. Switch tracks and adjust the volume in the top mini-player." },
+      "pl": { "Title": "Dwa utwory. Jeden nastrój.", "Tag": "Aktualizacja", "Description": "Najpierw Dean Martin — Let It Snow!, potem Kodak Black — Already. Zmieniaj utwory i reguluj głośność w górnym miniodtwarzaczu." },
+      "cs": { "Title": "Dvě skladby. Jedna nálada.", "Tag": "Aktualizace", "Description": "Nejprve Dean Martin — Let It Snow!, poté Kodak Black — Already. Přepínejte skladby a upravujte hlasitost v horním minipřehrávači." },
+      "ru": { "Title": "Два трека. Одно настроение.", "Tag": "Обновление", "Description": "Dean Martin — Let It Snow! по умолчанию и Kodak Black — Already. Переключайте треки в верхнем мини-плеере; настройка громкости остаётся под рукой." }
+    }
+  }
+]
